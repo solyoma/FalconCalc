@@ -3,8 +3,8 @@ Multi language Windows scientist's and programmer's calculator featuring arbitra
 # FalconCalcQt
 Qt based version of the calculator for multi platform (Windows, Linux, OsX) usage, with more options than the windows-only version (e.g. light, dark, black, blue styles)
 # Screenshots
-<img width="1065" height="806" alt="FCQT_screenshot" src="https://github.com/user-attachments/assets/490b316a-04b1-4c6e-9490-5b8f249fab39" />
-<img width="540" height="691" alt="image" src="https://github.com/user-attachments/assets/f4dcfda8-1019-41ba-a4f4-3d528e6fd94d" />
+<img width="522" height="271" alt="image" src="https://github.com/user-attachments/assets/609a7b33-9724-4214-a54d-5643c407a87e" />
+<img width="1096" height="1159" alt="image" src="https://github.com/user-attachments/assets/31d27cbe-b857-41f5-8f49-300cbee0b380" />
 
 # Description
   Every OS has a desktop calculator. These usually works like the physical calculators did, with buttons, separate normal and scientific modes. 
