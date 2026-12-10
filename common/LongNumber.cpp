@@ -759,11 +759,11 @@ SmartString RealNumber::_DecimalPartToString(const SmartString& strRounded, _Dis
 	int n = disp.nIntegerDigits;		// index in strRounded
 
 	int dd = disp.fmt.decDigits < 0 ? len - n + disp.nLeadingDecimalZeros : disp.fmt.decDigits; // # of digits to be shown
-	if (dd < 0)	// all digits integer diigits, no decimal part
+	if (dd < 0)	// all digits integer digits, no decimal part
 		return res = "";
 
 	LENGTH_TYPE dp = 0;					// index of decimal digits w.o. decimal delimiter spaces
-	if (disp.nLeadingDecimalZeros)	// expects	 disp.cntDecDigitsInDisplay > 
+	if (disp.nLeadingDecimalZeros > 0)	// expects	 disp.cntDecDigitsInDisplay > 
 	{
 		int dd0 = disp.nLeadingDecimalZeros;
 		while (dd0-- && disp.cntDecDigitsToDisplay > dp)
