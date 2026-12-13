@@ -109,6 +109,9 @@ FalconCalcQt::FalconCalcQt(QWidget *parent)  : QMainWindow(parent)
 
 	_LoadHistory();
 
+	// put window to the middle of the screen
+	move(QGuiApplication::primaryScreen()->availableGeometry().center() - rect().center());
+
 	lengine->ssNameOfDatFile = SmartString(FCSettings::homePath +  FalconCalcQt_DAT_FILE);
 	try
 	{
