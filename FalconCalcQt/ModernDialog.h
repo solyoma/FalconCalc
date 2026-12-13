@@ -110,7 +110,7 @@ class ModernTitleBar : public QWidget
 	Q_OBJECT
 public:
 	explicit ModernTitleBar(const ModernDialogTitleData &title, QWidget* parent = nullptr);
-	ModernTitleBar(const ModernTitleBar& o)  { *this = o; };
+	ModernTitleBar(const ModernTitleBar& o):QWidget(o.parentWidget())  { *this = o; };
 	ModernTitleBar(const ModernTitleBar&& o) noexcept
 	{
 		_title = o._title;

@@ -1481,12 +1481,12 @@ bool FalconCalcQt::_LoadState()
 
 	switch (_actScheme)
 	{
-//		case Scheme::schSystem:
+		case Scheme::schSystem:
 ////#ifndef _MSC_VER
 //			_actScheme = Scheme::schBlack;		 // to signal to make size changes under linux
 ////#endif
 //			on_actionSystemMode_triggered();
-//			break;
+			break;
 		case Scheme::schLight:
 			on_actionLightMode_triggered();
 			break;
