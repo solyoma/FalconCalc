@@ -3,10 +3,8 @@
 #include <cwchar>
 #include <iostream>
 #include <fstream>
+#include <windows.h>
 
-#ifdef QTSA_PROJECT
-	#include <QString>
-#endif
 #include "SmartString.h"
 
 
@@ -161,6 +159,28 @@ namespace SmString {
 
 
 
+	//*************************** String ****************
+	String::String(const char* pch)
+	{
+		while (*pch)
+			push_back(SCharT(*pch++));
+	}
+	String& String::operator=(const String& so)
+	{
+		while(*this != so)
+		{
+			clear();
+			for (size_t i = 0; i < so.length(); ++i)
+				push_back(so[i]);
+		}
+		return *this;
+	}
+	String& String::operator=(const base& so)
+	{
+		*this = (String)so;
+		return *this;
+	}
+	
 	//*************************** SmartString ****************
 
 	UTF8String SmartString::toUtf8String() const
@@ -417,19 +437,21 @@ namespace SmString {
 		else if (fillChar >= SCharT(0))
 			s = *(String*)this + String(n - length(), fillChar);
 
-		return s;
+		return SmartString(s);
 	}
 	SmartString SmartString::right(UTF8Pos n, SCharT fillChar) const	// may extend the string to the left
 	{
+		SmartString res;
 		if (n > length())	// must extend string to the left with fillchar
 		{
 			if (fillChar <= SCharT(0))
 				return *this;
 			n -= length();
-			return SmartString(n, fillChar) + *this;
+			res = SmartString(n, fillChar) + *this;
 		}
-		// else	just get the n unicode character
-		return substr(n);
+		else// else	just get the n unicode character
+			res = substr(n);
+		return res;
 	}
 
 	bool SmartString::operator==(const SmartString& s) const
@@ -463,15 +485,23 @@ namespace SmString {
 		if (!pos && n == npos)
 			return *this;
 
+		SmartString res;
 		if (n == npos)				//  special case: no fill!
-			return substr(pos);
+		{
+			res = substr(pos);
+			return res;
+		}
 
 		size_t limit = pos + n;	// first character after the string
 		if (limit <= length())
-			return substr(pos, n);  // xxxx xxXx
-
-		return substr(pos) + SmartString(limit - length(), fillChar);
+		{
+			res = substr(pos, n);  // xxxx xxXx
+			return res;
+		}
+		res = substr(pos) + SmartString(limit - length(), fillChar);
+		return res;
 	}
+
 	int SmartString::indexOf(const SCharT ch, size_t pos) const		// start from 'pos'
 	{
 		size_t i = find_first_of(ch, pos);
@@ -546,11 +576,16 @@ namespace SmString {
 
 	int SmartString::WidthInPixels(const String& string)
 	{
-#ifdef _WIN32
 		HDC gdc = GetDC(nullptr);
-		if(GetTextExtentExPoint(hdc, )
-#endif
-		return 0;
+		std::wstring ws = SmartString(string).ToWideString();
+		wchar_t* lpsz = new wchar_t[ws.length() + 1];
+		lpsz[ws.length()] = L'\0';
+		
+		int fit = 0;
+		SIZE sz;
+		(void)GetTextExtentExPointW(gdc, lpsz, string.length(), string.length(), &fit, 0, &sz);
+		ReleaseDC(nullptr, gdc);
+		return fit;
 	}
 	// end of namespace SmString
 

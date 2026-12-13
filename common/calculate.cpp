@@ -1956,6 +1956,9 @@ bool RowData::operator==(const RowData& rd)
     return !(*this != rd);
 }
 SmartString RowData::Serialize()
-{	   //	name				  body/definition					description								unit
-    return cols[0] + ssEqString + cols[1] + ssCommentDelimiterString + cols[3] + ssCommentDelimiterString + cols[2];
+{
+    SmartString s;
+    //	name				  body/definition					description								unit
+    s = cols[0] + ssEqString; s = s + cols[1] + ssCommentDelimiterString + cols[3] + ssCommentDelimiterString + cols[2];
+    return s;
 }

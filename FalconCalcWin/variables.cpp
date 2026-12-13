@@ -458,7 +458,8 @@ void TfrmVariables::tcVarsTabChange(void *sender, nlib::TabChangeParameters para
 		sgBuiltin->SetRowCount(bfunc.size());
 		for (int i = 0; i < bfunc.size(); ++i)
 		{
-			SmartString s = bfunc[i].name + (bfunc[i].funct1 ? sx1 : sx2);
+			SmartString s;
+			s = bfunc[i].name + (bfunc[i].funct1 ? sx1 : sx2);
 
 			sgBuiltin->SetString(0, i,s.ToWideString());
 			sgBuiltin->SetString(1, i, L"-");

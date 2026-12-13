@@ -1264,12 +1264,15 @@ TfrmMain::TfrmMain()
     _watchLimit = 5; // seconds
 	_maxHistDepth=0; // unlimited
 
-    if(!_LoadState(UserDir() + SmartString(FalconCalc_State_File)) )
+	SmartString s;
+	s = UserDir() + SmartString(FalconCalc_State_File);
+    if(!_LoadState(s) )
     {
         ShowDecOptions(false);
         ShowHexOptions(false);
     }
-    slHistory.LoadFromFile(UserDir() + SmartString(FalconCalc_Hist_File));
+	s = UserDir() + SmartString(FalconCalc_Hist_File);
+    slHistory.LoadFromFile(s);
 		// add max 20 items from slHistory to combo box
 	for (size_t i = 0; i < slHistory.size() && i < 20; i++)
 		if (cbInfix->Text() != slHistory[i].ToWideString())
@@ -1319,8 +1322,11 @@ TfrmMain::~TfrmMain()
 void TfrmMain::Destroy()
 {
 	lengine->SaveUserData();
-    _SaveState(UserDir() + SmartString(FalconCalc_State_File));
-	slHistory.SaveToFile(UserDir() + SmartString( FalconCalc_Hist_File) );
+	SmartString s;
+	s = UserDir() + SmartString(FalconCalc_State_File);
+	_SaveState(s);
+	s = UserDir() + SmartString(FalconCalc_Hist_File);
+	slHistory.SaveToFile(s);
 	delete lengine;
 	Form::Destroy();
 }

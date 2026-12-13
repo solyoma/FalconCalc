@@ -100,27 +100,15 @@ class String : public std::basic_string<SCharT>
 		String(const String& ssh) : base(ssh){}
 		String(const SCharT* ssh) : base(ssh) {}
 		String(const base& ssh) : base(ssh) {}
-		explicit String(const char* pch) 
-		{
-			while(*pch) 
-				push_back(SCharT(*pch++));
-		}
+		explicit String(const char* pch);
 		String(const std::string& s) : String(s.c_str()) {}
 		String(String::iterator from, String::iterator to) : base(from, to) { }
 
 		String(int len, SCharT ch) : base(len, ch) {}
 		~String() {}
 
-		String& operator=(const String& so)
-		{
-			*(String*)this = (String)so;
-			return *this;
-		}
-		String & operator=(const base& so)
-		{
-			*(String*)this = (String)so;
-			return *this;
-		}
+		String& operator=(const String& so);
+		String& operator=(const base& so);
 };
 
 using UTF8Pos = size_t;			// when used for unicode position (no unicode character in string: same as position)
@@ -147,7 +135,7 @@ public:
 	enum CaseSens { csCaseInsensitive, csCaseSensitive};
 public:
 	SmartString() : String() {}
-	SmartString(const String::base &s);
+	explicit SmartString(const String::base &s);
 	explicit SmartString(const UTF8String &s);
 	explicit SmartString(const char* pcstr);
 	explicit SmartString(const std::wstring ws);
@@ -211,8 +199,8 @@ public:
 	int indexOfRegex(const SmartString regexpString, size_t pos = 0) const;		// only first occurance
 	SmartString& toUpper();			// in this strin
 	SmartString& toLower();
-	SmartString asUpperCase() const { SmartString s = *this; s.toUpper(); return s; }
 	SmartString asLowerCase() const { SmartString s = *this; s.toLower(); return s; }
+	SmartString asUpperCase() const { SmartString s = *this; s.toUpper(); return s; }
 
 	void FromUtf8String(const UTF8String& ws);
 	UTF8String toUtf8String() const;

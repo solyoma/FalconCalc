@@ -1379,7 +1379,10 @@ SmartString RealNumber::ToDecimalString(const DisplayFormat &format)
 		return _numberString;
 	SmartString signStr = _SignString(format);
 	if (IsInf())
-		return 	signStr + _numberString;
+	{
+		signStr += _numberString;
+		return 	signStr;// +_numberString;
+	}
 	
 		// create a decimal string in the required format for the number without rounding
 		// including optional sign, decimal point,thousand and decimal separators, exponent
@@ -3010,7 +3013,7 @@ void RealNumber::_CorrectResult(RealNumber &left, String &result, int trailingch
 	LENGTH_TYPE maxLength = _maxLength + LengthOverFlow;
 	if (l > maxLength)
 		l = maxLength;
-	SmartString res = result;
+	SmartString res = SmartString(result);
 	res.erase(l, SmartString(result).npos);	// may erase all characters from string
 
 	if (carry)
