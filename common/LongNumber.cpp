@@ -747,11 +747,12 @@ SmartString RealNumber::_IntegerPartToString(const SmartString& sNumber, int sig
 	return res;
 }
 
-SmartString RealNumber::_DecimalPartToString(const SmartString& strRounded, _DisplData &disp, LENGTH_TYPE& nIntDigits) const
+SmartString RealNumber::_DecimalPartToString(_DisplData &disp) const
 {
-	LENGTH_TYPE len = strRounded.length();  // no leading zeros in numberString!
+	LENGTH_TYPE len = disp.strRounded.length();  // no leading zeros in numberString!
 	SmartString res;
-	if (!disp.nWFractionalPart)	//disp.fmt.decDigits < 0 && len <= disp.nIntegerDigits && !disp.nLeadingDecimalZeros)	// no decimal part
+// was 	if (!disp.nWFractionalPart && disp.fmt.decDigits <= 0)	//disp.fmt.decDigits < 0 && len <= disp.nIntegerDigits && !disp.nLeadingDecimalZeros)	// no decimal part
+	if (IsInt() && disp.fmt.decDigits <= 0)	// no decimal part and none required: no decimal point needed
 		return res;
 
 	res += _decPoint;
@@ -783,7 +784,7 @@ SmartString RealNumber::_DecimalPartToString(const SmartString& strRounded, _Dis
 		if (disp.fmt.useFractionSeparator && ((dp % 3) == 0 && dp))
 			res += chSpace;
 		++dp;
-		res += strRounded.at(n++, chZero);
+		res += disp.strRounded.at(n++, chZero);
 	}
 
 	if (disp.fmt.decDigits < 0)	// remove trailing zeros from fractional part
@@ -1404,7 +1405,7 @@ SmartString RealNumber::ToDecimalString(const DisplayFormat &format)
 	SmartString result;
 	int sign = _dsplD.nWFractionalPart == 0 && _dsplD.strRounded.empty() ? 1 : _sign;
 	result += _IntegerPartToString(_dsplD.strRounded, sign, _dsplD.fmt, _dsplD.nIntegerDigits, 3, false);
-	result += _DecimalPartToString(_dsplD.strRounded, _dsplD, _dsplD.nIntegerDigits);
+	result += _DecimalPartToString(_dsplD);
 	if (_dsplD.expLen)
 		result += _dsplD.strExponent;
 #ifdef QTSA_PROJECT
@@ -2493,7 +2494,7 @@ void RealNumber::_ShiftSmartString(RealNumber& rn, int byThisAmount)
  *------------------------------------------------------------*/
 SmartString RealNumber::_RoundNumberString(SmartString &numString, int &exponent, int rPos, int leadingZeros) const
 {
-	if (rPos < 0 || numString.at(0).IsAlpha() || (leadingZeros && leadingZeros >= rPos) )	// use all digits or string (NaN, Inf)
+	if (rPos < 0 || numString.isEmpty() || numString.at(0).IsAlpha() || (leadingZeros && leadingZeros >= rPos) )	// use all digits or string (NaN, Inf)
 		return numString;
 
 		// index of the digit to round up the string with

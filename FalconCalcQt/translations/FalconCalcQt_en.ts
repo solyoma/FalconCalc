@@ -40,50 +40,50 @@
 <context>
     <name>FalconCalcQt</name>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="398"/>
+        <location filename="../FalconCalcQt.cpp" line="401"/>
         <source>FalconCalc - History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="468"/>
+        <location filename="../FalconCalcQt.cpp" line="471"/>
         <source>FalconCalc - Variables &amp; Functions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="505"/>
+        <location filename="../FalconCalcQt.cpp" line="508"/>
         <source>FalconCalc - Question</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="505"/>
+        <location filename="../FalconCalcQt.cpp" line="508"/>
         <source>This will remove the whole of history.
 Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="517"/>
-        <location filename="../FalconCalcQt.cpp" line="563"/>
+        <location filename="../FalconCalcQt.cpp" line="520"/>
+        <location filename="../FalconCalcQt.cpp" line="566"/>
         <source>FalconCalc</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="517"/>
-        <location filename="../FalconCalcQt.cpp" line="563"/>
+        <location filename="../FalconCalcQt.cpp" line="520"/>
+        <location filename="../FalconCalcQt.cpp" line="566"/>
         <source>Restart the program to change the language!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="777"/>
+        <location filename="../FalconCalcQt.cpp" line="780"/>
         <source>Select Font</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="1215"/>
+        <location filename="../FalconCalcQt.cpp" line="1219"/>
         <source>FalconCalcQt - Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="1215"/>
+        <location filename="../FalconCalcQt.cpp" line="1219"/>
         <source>%1 is for a newer version of the program.
 There might be problems with it.</source>
         <translation type="unfinished"></translation>

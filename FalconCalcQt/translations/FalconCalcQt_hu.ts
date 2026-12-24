@@ -60,50 +60,50 @@
 <context>
     <name>FalconCalcQt</name>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="398"/>
+        <location filename="../FalconCalcQt.cpp" line="401"/>
         <source>FalconCalc - History</source>
         <translation>FalconCalcQt - ELőzmények</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="468"/>
+        <location filename="../FalconCalcQt.cpp" line="471"/>
         <source>FalconCalc - Variables &amp; Functions</source>
         <translation>falconCalc - Változók és függvények</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="505"/>
+        <location filename="../FalconCalcQt.cpp" line="508"/>
         <source>FalconCalc - Question</source>
         <translation>GalconCalc - Kérdés</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="505"/>
+        <location filename="../FalconCalcQt.cpp" line="508"/>
         <source>This will remove the whole of history.
 Are you sure?</source>
         <translation>Ez az összes előzményt törli. Ezt akarod?</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="517"/>
-        <location filename="../FalconCalcQt.cpp" line="563"/>
+        <location filename="../FalconCalcQt.cpp" line="520"/>
+        <location filename="../FalconCalcQt.cpp" line="566"/>
         <source>FalconCalc</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="517"/>
-        <location filename="../FalconCalcQt.cpp" line="563"/>
+        <location filename="../FalconCalcQt.cpp" line="520"/>
+        <location filename="../FalconCalcQt.cpp" line="566"/>
         <source>Restart the program to change the language!</source>
         <translation>A nyelv megváltoztatásához indítsd újra a programot!</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="777"/>
+        <location filename="../FalconCalcQt.cpp" line="780"/>
         <source>Select Font</source>
         <translation>Betűkészlet</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="1215"/>
+        <location filename="../FalconCalcQt.cpp" line="1219"/>
         <source>FalconCalcQt - Error</source>
         <translation>FalconCalcQt - Hiba</translation>
     </message>
     <message>
-        <location filename="../FalconCalcQt.cpp" line="1215"/>
+        <location filename="../FalconCalcQt.cpp" line="1219"/>
         <source>%1 is for a newer version of the program.
 There might be problems with it.</source>
         <translation>A %1 file a program újabb verziójához tartozik/ Ez problémákat okozhat.</translation>

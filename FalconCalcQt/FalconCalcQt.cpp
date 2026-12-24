@@ -1142,7 +1142,8 @@ void FalconCalcQt::on_rbNone_toggled(bool b)
 void FalconCalcQt::on_spnDecDigits_valueChanged(int val)
 {
 	lengine->displayFormat.decDigits = ui.chkDecDigits->isChecked() ? val : -1;
-	_ShowResults();
+	if(ui.chkDecDigits->isChecked())
+		_ShowResults();
 }
 
 

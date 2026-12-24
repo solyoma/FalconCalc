@@ -628,7 +628,7 @@ namespace LongNumber {
 		void _SetTooLong();
 								// allocates may change nIntDigits: stores the position in the result string
 		SmString::SmartString _IntegerPartToString(const SmString::SmartString &sNumber, int sign, const DisplayFormat &format, LENGTH_TYPE &nIntDigits, LENGTH_TYPE chunkSize, bool prefixToAllChunks) const;
-		SmString::SmartString _DecimalPartToString(const SmString::SmartString& sNumber, _DisplData &disp, LENGTH_TYPE& nIntDigits) const;
+		SmString::SmartString _DecimalPartToString(_DisplData &disp) const;
 		SmString::SmartString _RoundNumberString(SmString::SmartString& s, int& cntIntegerDigits /* == _exponent + 1 */, int roundingPosition, int cntLeadingZeros) const;
 
 		SmString::SCharT _AddDigits(SmString::SCharT digit1, SmString::SCharT digit2, int& carry) const;
