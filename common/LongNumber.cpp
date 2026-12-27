@@ -135,26 +135,26 @@ static const RealNumber rnNull("0"),
 			rn_au		("149597870700"),		// astronomival unit - definition (m)
 			rn_c		("299792458"),			// speed of light in vacuum	 m⋅s-1
 			rn_eps0		("8.8541878128E-12"),	// vacuum electric permittivity	(F/m)
-			rn_fsc		("7.297352569311E-3"),	// fine-structure constant (e^2/ (2 εo h c )
-			rn_G		("6.6743015E-11"),		// Newtonian constant of gravitation (m^3/(kg s^2))
+			rn_fsc		("7.2973525693E-3"),	// fine-structure constant (e^2/ (2 εo h c )
+			rn_G		("6.67430E-11"),		// Newtonian constant of gravitation (m^3/(kg s^2))
 			rn_gf		("9.81"),				// average g on Earth (9.81 m/s^2)
 			rn_h		("6.62607015E-34"),		// Planck constant  (J⋅s)
 			rn_hbar		("1.054571817E-34"),	// reduced Planck constant
 			rn_kb		("1.380649E-23"),		// Boltzmann constant (J/K)
-			rn_kc		("8.987551792314E9"),	// Coulomb constant (1/ (4 π εo)
+			rn_kc		("8.9875517923E9"),	// Coulomb constant (1/ (4 π εo)
 			rn_la		("6.02214076E23"),		// Avogadro constant	(1/mol)
-			rn_me		("9.109383701528E-31"),	// electron mass
+			rn_me		("9.1093837015E-31"),	// electron mass
 			rn_mf		("5.972168E24"),		// mass of the Earth (kg)
-			rn_mp		("1.6726219236951E-27"),// proton mass
+			rn_mp		("1.67262192369E-27"),// proton mass
 			rn_ms		("1.98849E30"),			// mass of the Sun	(kg)
 			rn_mu0		("1.25663706212E-6"),	// vacuum magnetic permeability (N/A^2)
 			rn_qe		("1.602176634E-19"),	// elementary charge (C)
-			rn_pfsc		("137.03599908421"),	// reciprocal of afs (approx 137) 
+			rn_pfsc		("137.035999084"),	// reciprocal of afs (approx 137) 
 			rn_rf		("6.378137E6"),			// radius of the Earth at the equator(m)
 			rn_rg		("8.31446261815324"),	// molar gas constant R (J/mol/K)
 			rn_rs		("6.957E8"),			// radius of the Sun (m)
 			rn_sb		("5.670374419E-8"),		// Stefan–Boltzmann constant (W/(m^2 K^4))
-			rn_u		("1.6605390666050E-27");// atomic mass unit (m(C12)/12  kg)
+			rn_u		("1.66053906660E-27");// atomic mass unit (m(C12)/12  kg)
 //-----------------------------------------------------------------------------------------------
 // seen from outside
 RealNumber	zero  		(rnNull), 
