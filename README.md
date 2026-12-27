@@ -62,19 +62,19 @@ Qt based version of the calculator for multi platform (Windows, Linux, OsX) usag
     - Built in mathematical constants:
            e (base of the natural logarithm), log2e (base 2 logarithm of e), log10e (or lge - base
            10 logarithm of e), ln2 (natural logarithm of 2)
-           pi(or π), pi2 (π/2), pi4 (π/4), ppi (1/π), tpi (2/√π), sqpi (√π), 
-           sqrt2 (√2), psqrt2 (1/√2)), sqrt3 (√3), sqrt3P2 (√3/2)
+           pi(or π), rpi (1/π), sqpi (√π), 
+           sqrt2 (√2), rsqrt2 (1/√2), sqrt3 (√3)
 
     - Built-in physical constants (units in []):
            a0 - Bohr radius, au - astronomical unit [m], c - speed of light in vacuum (definition - exact value) [m/s], 
            h  - Planck constant  [Js], hbar - reduced Planck constant [Js], 
-           qe - elementary charge [As], me - electron mass [kg], mp - proton mass [kg], 
-           u - atomic mass unit [1], k - Boltzmann constant [J/K],G  - Newtonian constant of gravitation [m^3/kg/s^2], 
-           gf - mean value of the gravitational acceleration on Earth (9.81 m/s²)
+           qe - elementary charge [As], em - electron mass [kg], mp - proton mass [kg], 
+           u - atomic mass unit [1], kb - Boltzmann constant [J/K],G  - Newtonian constant of gravitation [m^3/kg/s^2], 
+           ge - mean value of the gravitational acceleration on Earth (9.81 m/s²)
            eps0 - electric constant (vacuum permittivity) exact value [F /m]
-           mu0  - magnetic constant (vacuum permeability) exact value [N/A^2] = 4π·10^(-7), 
+           mu  - magnetic constant (vacuum permeability) exact value [N/A^2] = 4π·10^(-7), 
            kc  - Coulomb's constant 1/4π eps0 [N m^2/C^2], LA  - Avogadro's number [1/mol],
-           rf - Earth's radius [m], rg  - molar gas constant (8.31 J/ mol K), rs - Sun's radius
+           re - Earth's radius [m], rg  - molar gas constant (8.31 J/ mol K), rs - Sun's radius
            u - atomic mass unit
 
     - Any number of user variables/constants and functions may be defined with any valid arithmetic formula 
