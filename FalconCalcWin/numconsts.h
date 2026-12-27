@@ -62,18 +62,18 @@ struct NumConstants
 		    psqrt2(0.7071067811865475244008443621048490L), // 1/sqrt(2)
 		 // physical constants
 		 c(299792458.0),			// speed of light in vacuum definition - exact value [m/s]
-		 h(6.6260695729e-34),		// Planck constant  [Js]
-		 hbar(1.05457172647e-34),   // reduced Planck constant [Js]
-		 qe(1.60217656535e-19),		// elementary charge [As]
-		 me(9.1093829140e-31),		// electron mass [kg]
-		 mp(1.67262177774e-27),		// proton mass [kg]
-		 u(1.6605389217e-27),		// atomic mass unit [1]
-		 k(1.380648813e-23),		// Boltzmann constant [J/K]
-		 G(6.6738480e-11),           // Newtonian constant of gravitation [m^3/kg/s^2]
+		 h(6.62606957e-34),		// Planck constant  [Js]
+		 hbar(1.054571726e-34),   // reduced Planck constant [Js]
+		 qe(1.602176565e-19),		// elementary charge [As]
+		 me(9.10938291e-31),		// electron mass [kg]
+		 mp(1.672621777e-27),		// proton mass [kg]
+		 u(1.660538921e-27),		// atomic mass unit [1]
+		 k(1.3806488e-23),		// Boltzmann constant [J/K]
+		 G(6.67384e-11),           // Newtonian constant of gravitation [m^3/kg/s^2]
 		 eps0(8.854187817e-12),		// electric constant (vacuum permittivity) defined [F /m]
 		 mu0(1.25663706143592e-6),	// magnetic constant (vacuum permeability) defined [N/A^2] = 4 pi 1e-7
 		 kc(8.987551787e9),			// Coulomb's constant 1/4pi eps0 [N m^2/C^2]
-		 LA(6.0221412927e23)        // Avogadro's number [1/mol]
+		 LA(6.02214129e23)        // Avogadro's number [1/mol]
 		 {
             decpoint = std::use_facet<std::numpunct<char> >(std::cout.getloc()).decimal_point ();
             func_arg_separator = (decpoint == ',' ? ';' : ',');
